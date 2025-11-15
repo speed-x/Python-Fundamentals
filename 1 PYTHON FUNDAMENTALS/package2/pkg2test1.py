@@ -1,0 +1,2 @@
+import ModulesPractise1
+ModulesPractise1.greeting()
